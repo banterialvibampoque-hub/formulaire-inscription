@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'Admission — Université Nationale</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="validation.css">
+</head>
+<body>
+    <form id="admissionForm" novalidate>
+  <div class="form-card">
+ 
+    <!-- ══ HEADER ══ -->
+    <div class="form-header">
+      <div class="university-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2L2 8l12 6 12-6-12-6z" fill="white"/>
+            <path d="M2 8v7M26 8v7" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M6 10.5v4.5a8 8 0 0016 0v-4.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="14" y1="14" x2="14" y2="24" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span>Établissement d'enseignement supérieur</span>
+          <strong>Université Nationale</strong>
+        </div>
+      </div>
+      <h1>Formulaire d'Admission</h1>
+      <p>Remplissez tous les champs pour soumettre votre candidature universitaire.</p>
+    </div>
+ 
+    <!-- ══ CORPS DU FORMULAIRE ══ -->
+    <div class="form-body">
+ 
+      <!-- ── Section 1 : Informations personnelles ── -->
+      <div class="section-label">
+        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="8" cy="5" r="3" stroke="#1a5eb8" stroke-width="1.5"/>
+          <path d="M2 14c0-3.314 2.686-6 6-6s6 2.686 6 6" stroke="#1a5eb8" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Informations personnelles
+      </div>
+ 
+      <div class="field-row">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3 4h10v8H3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M3 7h10" stroke="currentColor" stroke-width="1.4"/>
+            </svg>
+            Prénom
+          </label>
+          <input type="text" id="prenom" placeholder="Marie" />
+          <span class="error-msg" id="err-prenom"></span>
+        </div>
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3 4h10v8H3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M3 7h10" stroke="currentColor" stroke-width="1.4"/>
+            </svg>
+            Nom de famille
+          </label>
+          <input type="text" id="nom" placeholder="Dupont" />
+          <span class="error-msg" id="err-nom"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <rect x="2" y="3" width="12" height="10" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M2 6l6 4 6-4" stroke="currentColor" stroke-width="1.4"/>
+            </svg>
+            Adresse e-mail
+          </label>
+          <input type="email" id="email" placeholder="marie.dupont@email.com" />
+          <span class="error-msg" id="err-email"></span>
+        </div>
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M3 3h3l1.5 3.5-2 1.2A9 9 0 009.3 10.5l1.2-2L14 10v3a1 1 0 01-1 1A11 11 0 012 4a1 1 0 011-1z"
+                stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            </svg>
+            Téléphone
+          </label>
+          <input type="tel" id="telephone" placeholder="+221 77 000 00 00" />
+          <span class="error-msg" id="err-telephone"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M5 2v3M11 2v3M2 7h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Date de naissance
+          </label>
+          <input type="date" id="datenaissance" />
+          <span class="error-msg" id="err-datenaissance"></span>
+        </div>
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M8 4v4l3 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Nationalité
+          </label>
+          <input type="text" id="nationalite" placeholder="Sénégalaise" />
+          <span class="error-msg" id="err-nationalite"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row full">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M8 2C5.2 2 3 4.686 3 8s2.2 6 5 6 5-2.686 5-6-2.2-6-5-6z" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M3 8h10M8 2c-1.2 1.5-2 3.6-2 6s.8 4.5 2 6M8 2c1.2 1.5 2 3.6 2 6s-.8 4.5-2 6"
+                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Pays de résidence
+          </label>
+          <input type="text" id="pays" placeholder="Sénégal" />
+          <span class="error-msg" id="err-pays"></span>
+        </div>
+      </div>
+ 
+      <!-- ── Section 2 : Parcours académique ── -->
+      <div class="section-label">
+        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 13V6l6-4 6 4v7H2z" stroke="#1a5eb8" stroke-width="1.5" stroke-linejoin="round"/>
+          <rect x="5.5" y="9" width="5" height="4" stroke="#1a5eb8" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+        Parcours académique
+      </div>
+ 
+      <div class="field-row full">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M4 3h8a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1z" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M5 7h6M5 10h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Dernier établissement fréquenté
+          </label>
+          <input type="text" id="etablissement" placeholder="Lycée Seydou Nourou Tall, Dakar" />
+          <span class="error-msg" id="err-etablissement"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M8 2l1.5 4.5H14l-3.7 2.7 1.5 4.8L8 11.3l-3.8 2.7 1.5-4.8L2 6.5h4.5z"
+                stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            </svg>
+            Diplôme obtenu
+          </label>
+          <select id="diplome">
+            <option value="" disabled selected>Choisir…</option>
+            <option>Baccalauréat général</option>
+            <option>Baccalauréat technologique</option>
+            <option>Baccalauréat professionnel</option>
+            <option>Diplôme équivalent étranger</option>
+          </select>
+          <span class="error-msg" id="err-diplome"></span>
+        </div>
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M8 2l1.5 4.5H14l-3.7 2.7 1.5 4.8L8 11.3l-3.8 2.7 1.5-4.8L2 6.5h4.5z"
+                stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            </svg>
+            Mention obtenue
+          </label>
+          <select id="mention">
+            <option value="" disabled selected>Choisir…</option>
+            <option>Très bien</option>
+            <option>Bien</option>
+            <option>Assez bien</option>
+            <option>Passable</option>
+          </select>
+          <span class="error-msg" id="err-mention"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M5 2v3M11 2v3M2 7h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Année d'obtention
+          </label>
+          <input type="number" id="annee" placeholder="2024" min="1990" max="2026" />
+          <span class="error-msg" id="err-annee"></span>
+        </div>
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M8 2v4M4 4l2.83 2.83M2 8h4M4 12l2.83-2.83M8 14v-4M12 12l-2.83-2.83M14 8h-4M12 4l-2.83 2.83"
+                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Moyenne générale (/ 20)
+          </label>
+          <input type="number" id="moyenne" placeholder="15.5" min="0" max="20" step="0.1" />
+          <span class="error-msg" id="err-moyenne"></span>
+        </div>
+      </div>
+ 
+      <!-- ── Section 3 : Programme souhaité ── -->
+      <div class="section-label">
+        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 4H2a1 1 0 00-1 1v7a1 1 0 001 1h12a1 1 0 001-1V5a1 1 0 00-1-1z" stroke="#1a5eb8" stroke-width="1.5"/>
+          <path d="M5 4V3a1 1 0 011-1h4a1 1 0 011 1v1" stroke="#1a5eb8" stroke-width="1.5"/>
+          <path d="M8 8v3M6.5 9.5h3" stroke="#1a5eb8" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Programme souhaité
+      </div>
+ 
+      <div class="field-row full">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M2 4h12v9H2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M2 4l6 5 6-5" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            </svg>
+            Faculté / Département
+          </label>
+          <select id="faculte">
+            <option value="" disabled selected>Sélectionner une faculté</option>
+            <option>Sciences &amp; Technologies</option>
+            <option>Droit &amp; Sciences Politiques</option>
+            <option>Économie &amp; Gestion</option>
+            <option>Lettres &amp; Sciences Humaines</option>
+            <option>Médecine &amp; Santé Publique</option>
+            <option>Informatique &amp; Numérique</option>
+            <option>Architecture &amp; Urbanisme</option>
+          </select>
+          <span class="error-msg" id="err-faculte"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row full">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M8 2v4M4 4l2.83 2.83M2 8h4M4 12l2.83-2.83M8 14v-4M12 12l-2.83-2.83M14 8h-4M12 4l-2.83 2.83"
+                stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Niveau d'études visé
+          </label>
+          <div class="radio-group" id="levelGroup">
+            <label class="radio-opt"><input type="radio" name="level" value="L1" /> Licence 1</label>
+            <label class="radio-opt"><input type="radio" name="level" value="L2" /> Licence 2</label>
+            <label class="radio-opt"><input type="radio" name="level" value="L3" /> Licence 3</label>
+            <label class="radio-opt"><input type="radio" name="level" value="M1" /> Master 1</label>
+            <label class="radio-opt"><input type="radio" name="level" value="M2" /> Master 2</label>
+            <label class="radio-opt"><input type="radio" name="level" value="Doc" /> Doctorat</label>
+          </div>
+          <span class="error-msg" id="err-level"></span>
+        </div>
+      </div>
+ 
+      <div class="field-row full">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M5 2v3M11 2v3M2 7h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Année académique souhaitée
+          </label>
+          <select id="anneeAcademique">
+            <option value="" disabled selected>Choisir…</option>
+            <option>2025 – 2026</option>
+            <option>2026 – 2027</option>
+          </select>
+          <span class="error-msg" id="err-anneeAcademique"></span>
+        </div>
+      </div>
+ 
+      <!-- ── Section 4 : Lettre de motivation ── -->
+      <div class="section-label">
+        <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 2h8a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V3a1 1 0 011-1z" stroke="#1a5eb8" stroke-width="1.5"/>
+          <path d="M5 6h6M5 9h6M5 12h3" stroke="#1a5eb8" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Lettre de motivation
+      </div>
+ 
+      <div class="field-row full">
+        <div class="field">
+          <label>
+            <svg viewBox="0 0 16 16" fill="none">
+              <path d="M2 12V5l2-2h8l2 2v7l-2 2H4l-2-2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M5 9h6M5 7h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+            Exposez votre motivation
+          </label>
+          <textarea id="motivation" placeholder="Expliquez pourquoi vous souhaitez rejoindre cet établissement, votre projet professionnel, et ce que vous apportez à la communauté universitaire..."></textarea>
+          <span class="error-msg" id="err-motivation"></span>
+        </div>
+      </div>
+ 
+      <!-- Case à cocher consentement -->
+      <label class="checkbox-wrap">
+        <input type="checkbox" id="consentement" />
+        <span>
+          Je certifie que toutes les informations fournies sont exactes et complètes.
+          J'accepte les <a href="#">conditions d'admission</a> ainsi que la
+          <a href="#">politique de confidentialité</a> de l'Université Nationale.
+        </span>
+      </label>
+      <span class="error-msg" id="err-consentement"></span>
+ 
+      <!-- Bouton soumettre -->
+      <button class="submit-btn" type="submit">
+        <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 9h14M10 4l6 5-6 5" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Soumettre ma candidature
+      </button>
+ 
+      <!-- Message de succès -->
+      <div class="success-msg" id="successMsg">
+        <svg viewBox="0 0 20 20" fill="none" width="22" height="22">
+          <circle cx="10" cy="10" r="9" stroke="#0f6e56" stroke-width="1.6"/>
+          <path d="M6 10l3 3 5-5" stroke="#0f6e56" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Candidature soumise avec succès ! Vous recevrez une confirmation par e-mail.
+      </div>
+ 
+      <div class="form-footer">
+        Déjà un compte ? <a href="#">Connectez-vous</a> &nbsp;·&nbsp;
+        Besoin d'aide ? <a href="#">Contactez le service des admissions</a>
+      </div>
+ 
+    </div><!-- /form-body -->
+  </div><!-- /form-card -->
+  </form>
+ 
+  <script src="validation.js"></script>
+</body>
+</html>
